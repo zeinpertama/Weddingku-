@@ -1,0 +1,19 @@
+{
+  "name": "Undangan Pernikahan Fuat dan Nela",
+  "short_name": "Fuat & Nela",
+  "description": "Undangan pernikahan Fuat Zein dan Nela Refiyanti — 26 Maret 2027",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#361811",
+  "theme_color": "#361811",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

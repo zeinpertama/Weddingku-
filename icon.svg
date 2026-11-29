@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#361811"/>
+  <circle cx="256" cy="256" r="196" fill="none" stroke="#c09a5e" stroke-width="6"/>
+  <circle cx="256" cy="256" r="178" fill="none" stroke="#c09a5e" stroke-width="2" opacity="0.6"/>
+  <text x="256" y="252" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="120" fill="#e8d9b8">F&#160;&amp;&#160;N</text>
+  <text x="256" y="322" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" letter-spacing="6" fill="#c09a5e">26 . 03 . 2027</text>
+</svg>

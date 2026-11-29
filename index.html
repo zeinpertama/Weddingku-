@@ -166,6 +166,10 @@ section,header.hero{scroll-margin-top:12px}
 /* BOTTOM NAV */
 .bottom-nav{position:fixed;left:0;right:0;bottom:0;z-index:40;background:rgba(54,24,17,.97);border-top:1px solid rgba(212,186,130,.45);display:none;padding:6px 6px calc(6px + env(safe-area-inset-bottom));box-shadow:0 -8px 28px rgba(40,16,9,.28)}
 .bottom-nav.show{display:block}
+.music-btn{position:fixed;right:14px;bottom:86px;z-index:60;width:46px;height:46px;border-radius:50%;border:1px solid rgba(212,186,130,.65);background:rgba(54,24,17,.93);color:#dcbc84;font-size:21px;line-height:1;cursor:pointer;box-shadow:0 6px 18px rgba(40,16,9,.35);display:none;align-items:center;justify-content:center}
+.music-btn.show{display:flex}
+.music-btn.off{opacity:.55}
+.music-btn.off span{text-decoration:line-through}
 .bottom-nav-inner{max-width:560px;margin:0 auto;display:grid;grid-template-columns:repeat(5,1fr);gap:2px}
 .bottom-nav a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:56px;padding:7px 2px 5px;border-radius:12px;text-decoration:none;color:#decfc0;font-size:.68rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase}
 .bottom-nav a svg{width:21px;height:21px}
@@ -437,6 +441,9 @@ footer strong{color:var(--gold-light);font-weight:500}
     }catch(e){}
     // iPhone (Safari tidak mendukung fullscreen API): sembunyikan toolbar dengan menggulir sedikit
     setTimeout(function(){ window.scrollTo(0,1); }, 400);
+    // Musik latar: Kusuma Wijaya - Niken Salindry
+    var bgm=document.getElementById('bgMusic');
+    if(bgm){ bgm.volume=0.7; bgm.play().catch(function(){}); document.getElementById('musicBtn').classList.add('show'); }
   });
 
   // Menu bawah: gulir halus + tanda aktif mengikuti posisi gulir
@@ -559,6 +566,20 @@ footer strong{color:var(--gold-light);font-weight:500}
   } else {
     document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('visible'); });
   }
+})();
+</script>
+
+<audio id="bgMusic" loop preload="none" src="https://is3.cloudhost.id/mp3undangan/Niken%20Salindry%20-%20KUSUMA%20WIJAYA%2000_00_10-.mp3"></audio>
+<button class="music-btn" id="musicBtn" aria-label="Musik latar" title="Musik latar"><span>&#9834;</span></button>
+<script>
+(function(){
+  var btn=document.getElementById('musicBtn'), bgm=document.getElementById('bgMusic');
+  if(!btn||!bgm) return;
+  btn.addEventListener('click', function(){
+    if(bgm.paused){ bgm.play().catch(function(){}); btn.classList.remove('off'); }
+    else { bgm.pause(); btn.classList.add('off'); }
+  });
+  bgm.addEventListener('error', function(){ btn.style.display='none'; });
 })();
 </script>
 </body>

@@ -170,6 +170,12 @@ section,header.hero{scroll-margin-top:12px}
 .music-btn.show{display:flex}
 .music-btn.off{opacity:.55}
 .music-btn.off span{text-decoration:line-through}
+.story{margin-top:46px}
+.story-num{font-family:var(--serif);font-size:2.6rem;font-weight:600;color:var(--gold);line-height:1;margin:0}
+.story-title{font-size:1.45rem;color:var(--sage-deep);margin:8px 0 2px}
+.story-sub{font-style:italic;color:var(--gold-dark);letter-spacing:.08em;margin:0 0 4px}
+.story-video{width:100%;border-radius:16px;border:1px solid rgba(192,154,94,.55);background:#361811;box-shadow:0 10px 28px rgba(54,24,17,.25);display:block;margin:16px 0}
+.story p{margin:0}
 .bottom-nav-inner{max-width:560px;margin:0 auto;display:grid;grid-template-columns:repeat(5,1fr);gap:2px}
 .bottom-nav a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:56px;padding:7px 2px 5px;border-radius:12px;text-decoration:none;color:#decfc0;font-size:.68rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase}
 .bottom-nav a svg{width:21px;height:21px}
@@ -269,6 +275,40 @@ footer strong{color:var(--gold-light);font-weight:500}
           <p>Dalam balutan kebaya hijau sage dan untaian melati, Nela menyambut hari istimewa ini dengan hati yang lapang dan penuh kebahagiaan.</p>
         </article>
       </div>
+    </div>
+  </section>
+
+  <!-- LOVE STORY -->
+  <section class="cerita" id="cerita">
+    <div class="wrap">
+      <p class="kicker">Cerita Kami</p>
+      <h2 class="section-title">Love Story</h2>
+      <p class="section-sub">Tiga bab kecil dari perjalanan kami menuju selamanya.</p>
+      <div class="divider">❦</div>
+
+      <article class="story reveal">
+        <p class="story-num">01</p>
+        <h3 class="story-title">Pertemuan yang Mengawali Segalanya</h3>
+        <p class="story-sub">Awal dari Kita</p>
+        <video class="story-video" controls playsinline preload="metadata" src="lovestory-1.mp4"></video>
+        <p>Tak pernah kami bayangkan, sebuah pertemuan sederhana akan membawa kami sejauh ini. Berawal dari saling mengenal, bertukar cerita, hingga perlahan menemukan kenyamanan dalam diri satu sama lain. Tanpa banyak kata, hati kami mulai menyadari bahwa ada sesuatu yang istimewa dari pertemuan ini.</p>
+      </article>
+
+      <article class="story reveal">
+        <p class="story-num">02</p>
+        <h3 class="story-title">Ketika Hati Mulai Memilih</h3>
+        <p class="story-sub">Melangkah Lebih Serius</p>
+        <video class="story-video" controls playsinline preload="metadata" src="lovestory-2.mp4"></video>
+        <p>Seiring berjalannya waktu, kami semakin mengenal satu sama lain, bukan hanya tentang bahagia, tetapi juga tentang kekurangan dan perbedaan. Kami belajar untuk saling memahami, menguatkan, dan tetap bertahan dalam setiap keadaan. Hingga akhirnya, kami menyadari bahwa bukan lagi tentang siapa yang datang, melainkan siapa yang ingin kami ajak pulang.</p>
+      </article>
+
+      <article class="story reveal">
+        <p class="story-num">03</p>
+        <h3 class="story-title">Memilih Selamanya</h3>
+        <p class="story-sub">Hari di Mana Kita Menjadi Satu</p>
+        <video class="story-video" controls playsinline preload="metadata" src="lovestory-3.mp4"></video>
+        <p>Dengan segala doa, harapan, dan rasa syukur, hari ini kami memilih untuk melangkah bersama dalam ikatan suci pernikahan. Bukan karena perjalanan kami selalu sempurna, tetapi karena kami percaya, bersama adalah tempat terbaik untuk tumbuh dan pulang. Kini, dua cerita menjadi satu, dan semoga cinta ini selalu menemukan jalannya untuk bertahan, hingga waktu membawa kami menua bersama.</p>
+      </article>
     </div>
   </section>
 
@@ -411,6 +451,7 @@ footer strong{color:var(--gold-light);font-weight:500}
   <div class="bottom-nav-inner">
     <a href="#beranda" data-nav="beranda" class="active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg>Beranda</a>
     <a href="#mempelai" data-nav="mempelai"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 20c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5"/><circle cx="17" cy="9" r="2.6"/><path d="M15.5 14.6c2.9.1 4.6 1.9 5 4.4"/></svg>Mempelai</a>
+    <a href="#cerita" data-nav="cerita"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 21C7 16.5 3 13.3 3 9.3 3 6.4 5.2 4.5 7.7 4.5c1.7 0 3.3.9 4.3 2.4 1-1.5 2.6-2.4 4.3-2.4 2.5 0 4.7 1.9 4.7 4.8 0 4-4 7.2-9 11.7z"/></svg>Cerita</a>
     <a href="#acara" data-nav="acara"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Acara</a>
     <a href="#galeri" data-nav="galeri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="M3 17l5.5-4 4 3 3.5-2.5L21 17"/></svg>Galeri</a>
     <a href="#rsvp" data-nav="rsvp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>RSVP</a>
@@ -463,7 +504,7 @@ footer strong{color:var(--gold-light);font-weight:500}
     var spy = new IntersectionObserver(function(entries){
       entries.forEach(function(en){ if(en.isIntersecting){ setActive(en.target.id); } });
     },{rootMargin:'-38% 0px -55% 0px', threshold:0});
-    ['beranda','mempelai','acara','galeri','rsvp'].forEach(function(id){
+    ['beranda','mempelai','cerita','acara','galeri','rsvp'].forEach(function(id){
       var el=document.getElementById(id); if(el) spy.observe(el);
     });
   }
@@ -580,6 +621,19 @@ footer strong{color:var(--gold-light);font-weight:500}
     else { bgm.pause(); btn.classList.add('off'); }
   });
   bgm.addEventListener('error', function(){ btn.style.display='none'; });
+})();
+</script>
+
+<script>
+(function(){
+  var bgm=document.getElementById('bgMusic');
+  if(!bgm) return;
+  var wasPlaying=false;
+  document.querySelectorAll('.story-video').forEach(function(v){
+    v.addEventListener('play', function(){ if(!bgm.paused){ wasPlaying=true; bgm.pause(); } });
+    v.addEventListener('pause', function(){ if(wasPlaying){ wasPlaying=false; bgm.play().catch(function(){}); } });
+    v.addEventListener('ended', function(){ if(wasPlaying){ wasPlaying=false; bgm.play().catch(function(){}); } });
+  });
 })();
 </script>
 </body>

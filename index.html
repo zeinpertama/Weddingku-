@@ -517,7 +517,7 @@ footer strong{color:var(--gold-light);font-weight:500}
     setTimeout(function(){ window.scrollTo(0,1); }, 400);
     // Musik latar: Kusuma Wijaya - Niken Salindry
     var bgm=document.getElementById('bgMusic');
-    if(bgm){ bgm.volume=0.7; bgm.play().catch(function(){}); var mb=document.getElementById('musicBtn'); mb.classList.add('show'); mb.classList.remove('off'); mb.querySelector('span').textContent='\u275A\u275A'; document.getElementById('scrollBtn').classList.add('show'); }
+    if(bgm){ bgm.volume=0.7; if(!bgm.src && window.MBAYANGNE_B64){ try{ var bin=atob(window.MBAYANGNE_B64); var by=new Uint8Array(bin.length); for(var i=0;i<bin.length;i++){ by[i]=bin.charCodeAt(i); } bgm.src=URL.createObjectURL(new Blob([by],{type:'audio/mpeg'})); }catch(e){} } bgm.play().catch(function(){}); var mb=document.getElementById('musicBtn'); mb.classList.add('show'); mb.classList.remove('off'); mb.querySelector('span').textContent='\u275A\u275A'; document.getElementById('scrollBtn').classList.add('show'); }
   });
 
   // Menu bawah: gulir halus + tanda aktif mengikuti posisi gulir
@@ -643,7 +643,7 @@ footer strong{color:var(--gold-light);font-weight:500}
 })();
 </script>
 
-<audio id="bgMusic" loop preload="none" src="https://is3.cloudhost.id/mp3undangan/Niken%20Salindry%20-%20KUSUMA%20WIJAYA%2000_00_10-.mp3"></audio>
+<audio id="bgMusic" loop preload="none"></audio>
 <button class="music-btn" id="musicBtn" aria-label="Musik latar" title="Musik latar"><span>&#9834;</span></button>
 <button class="scroll-btn" id="scrollBtn" aria-label="Scroll otomatis" title="Scroll otomatis"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="5"/><line x1="12" y1="6.5" x2="12" y2="9.5"/></svg></button>
 <script>
@@ -717,5 +717,6 @@ footer strong{color:var(--gold-light);font-weight:500}
   setTimeout(start, 15000);
 })();
 </script>
+<script src="mbayangne.js"></script>
 </body>
 </html>
